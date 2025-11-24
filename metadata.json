@@ -1,0 +1,5 @@
+{
+  "name": "Nebula Sudoku",
+  "description": "A visually stunning, AI-enhanced Sudoku game featuring dynamic hints powered by Gemini 2.5 Flash, note-taking capabilities, and an immersive cosmic aesthetic.",
+  "requestFramePermissions": []
+}
